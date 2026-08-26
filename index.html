@@ -3,41 +3,172 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>PiggyVest - The Better Way to Save & Invest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Uchen&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="nav-one">
-        <img src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/logo_08e6965627/logo_08e6965627.svg" alt="">
-        <a href="" class="nav-bar" >save</a>
-        <a href="https://www.piggyvest.com/invest" class="nav-bar" >invest</a>
-        <a href="https://www.piggyvest.com/stories" class="nav-bar">stories</a>
-        <a href="https://www.piggyvest.com/faq" class="nav-bar">FAQs</a>
-        <a  hrcef="https://www.piggyvest.com/" class="nav-bar">Resources <img src="" alt=""></a>
-    </div>
-    <div class="div-two">
-        <button class="new account">create free account</button>
-        <button class="sign">sign in</button>
-    </div class="content1">
-        <h1>The better way Piggyvest Icon to save and invest.</h1>
-    <div>
-        <div class="content2">
-            <p>Piggyvest helps over 6 million customers achieve their financial goals by helping them save and invest with ease.</p>
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <a href="#">
+                    <img src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/logo_08e6965627/logo_08e6965627.svg" alt="PiggyVest Logo" class="logo">
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features" class="nav-link">Save</a></li>
+                <li><a href="https://www.piggyvest.com/invest" target="_blank" rel="noopener noreferrer" class="nav-link">Invest</a></li>
+                <li><a href="https://www.piggyvest.com/stories" target="_blank" rel="noopener noreferrer" class="nav-link">Stories</a></li>
+                <li><a href="https://www.piggyvest.com/faq" target="_blank" rel="noopener noreferrer" class="nav-link">FAQs</a></li>
+                <li><a href="https://www.piggyvest.com/" target="_blank" rel="noopener noreferrer" class="nav-link">Resources</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#signup" class="btn btn-outline">Sign in</a>
+                <a href="#signup" class="btn btn-primary">Create free account</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <span class="badge">🔒 Guaranteed 10%-25% Returns</span>
+                    <h1 class="hero-title">The better way to save and invest.</h1>
+                    <p class="hero-subtitle">
+                        PiggyVest helps over 6 million customers achieve their financial goals by helping them save and invest with ease.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#signup" class="btn btn-primary btn-large">Create free account</a>
+                        <a href="#signup" class="btn btn-secondary btn-large">Sign in</a>
+                    </div>
+                    <div class="hero-trust">
+                        <span>🛡️ Bank-grade security & PCI-DSS compliant</span>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <div class="hero-bg-card">
+                        <img src="./image/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif" alt="PiggyVest Dashboard Preview" class="img-hero-bg">
+                    </div>
+                    <div class="card-floating card-1">
+                        <img src="./image/cardOne-0d5bf39a8b3858c9b34b63de95ebc501.png" alt="Savings Card 1">
+                    </div>
+                    <div class="card-floating card-2">
+                        <img src="./image/cardTwo-0e3c5d0fff861b86c3beef74d3c312e8.png" alt="Savings Card 2">
+                    </div>
+                    <div class="card-floating card-3">
+                        <img src="./image/CardThree-5db989b5b11e2dec7f5f7a935a450fba.png" alt="Savings Card 3">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features / Products Section -->
+        <section id="features" class="features-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>4 ways to build your savings</h2>
+                    <p>Earn 10% - 25% annual interest on your savings depending on the plan you choose.</p>
+                </div>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon blue">💰</div>
+                        <h3>Automated Savings</h3>
+                        <p>Strict savings automatically. Daily, weekly or monthly. Set it and forget it.</p>
+                        <span class="feature-tag">Piggybank</span>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon green">🎯</div>
+                        <h3>Goal-oriented Savings</h3>
+                        <p>Reach all your savings goals faster. Save towards multiple goals on your own or with a group.</p>
+                        <span class="feature-tag">Target Savings</span>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon purple">🔒</div>
+                        <h3>Fixed Savings</h3>
+                        <p>Lock up funds for a fixed period to avoid temptation. Earn interest up front.</p>
+                        <span class="feature-tag">Safelock</span>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon pink">⚡</div>
+                        <h3>Flexible Savings</h3>
+                        <p>Save, transfer, withdraw, manage and organize your money for emergencies at any time.</p>
+                        <span class="feature-tag">Flex Naira</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sign Up Section -->
+        <section id="signup" class="signup-section">
+            <div class="signup-container">
+                <div class="signup-info">
+                    <h2>Create a free account</h2>
+                    <p>Join over 6 million people who save & invest with PiggyVest.</p>
+                    <ul class="signup-benefits">
+                        <li>✅ Build your savings habit effortlessly</li>
+                        <li>✅ High interest rates paid upfront or monthly</li>
+                        <li>✅ Bank-grade security with 256-bit SSL encryption</li>
+                        <li>✅ Transparent fees and zero hidden charges</li>
+                    </ul>
+                </div>
+                <div class="signup-card">
+                    <form class="signup-form" onsubmit="event.preventDefault(); alert('Account creation submitted!');">
+                        <h3>Create Account</h3>
+
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" placeholder="e.g. John Doe" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="e.g. name@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="e.g. 08012345678" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="password">Password</label>
+                            <input type="password" id="password" placeholder="At least 8 characters" minlength="8" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="referrer">Referral Code or Phone Number (Optional)</label>
+                            <input type="text" id="referrer" placeholder="Optional code">
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Create Free Account</button>
+
+                        <p class="form-footer">
+                            Already have an account? <a href="#">Log In</a>
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="https://storage.googleapis.com/piggyvestwebsite/piggywebsite2020/logo_08e6965627/logo_08e6965627.svg" alt="PiggyVest Logo" class="logo">
+                <p>PiggyVest (formerly piggybank.ng) is the leading online savings & investing platform in Nigeria.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Piggytech Global Limited. All rights reserved.</p>
+            </div>
         </div>
-    </div>
-    <div class="parent">
-        <div class="img-div">
-            <img src="./image/headerBGhome-9c6bf21c25fa09992d4dffc8395557b0.avif" alt="" width="1240px" height="620px">
-        </div>
-        <div class="img1-div">
-            <img src="image\cardOne-0d5bf39a8b3858c9b34b63de95ebc501.png" width="380px" height="250px" alt="">
-        </div>
-        <div class="img2-div">
-            <img src="image\cardOne-0d5bf39a8b3858c9b34b63de95ebc501.png" width="380px" height="250px" alt="">
-        </div>
-        <div class="img3-div">
-            <img src="image\CardThree-5db989b5b11e2dec7f5f7a935a450fba.png" width="380px" height="250px" alt="">
-        </div>
-    </div>
+    </footer>
 </body>
 </html>
